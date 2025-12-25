@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naveen Kaushik - Resume</title>
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- CSS styles -->
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        header {
+            background-color: #343a40;
+            color: #f8f9fa;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            font-weight: 600;
+        }
+        header p {
+            margin-top: 0.5rem;
+            font-size: 1.2rem;
+            font-weight: 300;
+            opacity: 0.8;
+        }
+        nav {
+            margin-top: 1rem;
+        }
+        nav a {
+            color: #f8f9fa;
+            margin: 0 0.5rem;
+            text-decoration: none;
+            font-weight: 400;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #adb5bd;
+        }
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        section {
+            margin-bottom: 2.5rem;
+            opacity: 0;
+            animation: fadeIn 1s ease forwards;
+        }
+        section:nth-child(1) { animation-delay: 0.1s; }
+        section:nth-child(2) { animation-delay: 0.2s; }
+        section:nth-child(3) { animation-delay: 0.3s; }
+        section:nth-child(4) { animation-delay: 0.4s; }
+        section:nth-child(5) { animation-delay: 0.5s; }
+        section:nth-child(6) { animation-delay: 0.6s; }
+        section:nth-child(7) { animation-delay: 0.7s; }
+        section:nth-child(8) { animation-delay: 0.8s; }
+        /* Fade-in animation */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        h2 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #343a40;
+            display: inline-block;
+            padding-bottom: 4px;
+        }
+        .skills-list, .hobbies-list {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .skills-list li, .hobbies-list li {
+            background-color: #e9ecef;
+            display: inline-block;
+            margin: 0.3rem 0.5rem 0.3rem 0;
+            padding: 0.4rem 0.8rem;
+            border-radius: 4px;
+        }
+        /* Responsive */
+        @media (min-width: 768px) {
+            .two-columns {
+                display: flex;
+                justify-content: space-between;
+            }
+            .two-columns > div {
+                width: 48%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Naveen Kaushik</h1>
+        <p>Bachelor of Computer Application (BCA) Student</p>
+        <nav>
+            <a href="#summary">Summary</a>
+            <a href="#education">Education</a>
+            <a href="#projects">Projects</a>
+            <a href="#achievements">Achievements</a>
+            <a href="#skills">Skills</a>
+            <a href="#interpersonal">Interpersonal</a>
+            <a href="#hobbies">Interests</a>
+            <a href="#languages">Languages</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <div class="container">
+        <section id="summary">
+            <h2>Professional Summary</h2>
+            <p>Pursuing a Bachelor’s degree in Computer Application. Recognized for outstanding performance in core programming subjects. Possessing strong interpersonal skills like C, C++, and Python during semester evaluations. With a passion for software development, I am eager to kickstart my career and contribute positively to a forward-thinking organization.</p>
+        </section>
+        <div class="two-columns">
+            <div>
+                <section id="education">
+                    <h2>Education</h2>
+                    <ul>
+                        <li><strong>Bachelor of Computer Application</strong>, Kurukshetra University, Kurukshetra (2023 – 2026) – CGPA: 8.0</li>
+                        <li><strong>12th (HBSE)</strong>, Tagore Public Sr. Sec. School, Fatehabad (2022 – 2023) – 86.4%</li>
+                        <li><strong>10th (HBSE)</strong>, Tagore Public Sr. Sec. School, Fatehabad (2020 – 2021) – 100%</li>
+                    </ul>
+                </section>
+                <section id="projects">
+                    <h2>Training & Projects</h2>
+                    <ul>
+                        <li><strong>Ongoing:</strong> AI-based language model for material science (Python)</li>
+                        <li><strong>Completed:</strong> Web Development</li>
+                    </ul>
+                </section>
+                <section id="contact">
+                    <h2>Contact</h2>
+                    <p>Email: <a href="mailto:kaushiknaveen120@gmail.com">kaushiknaveen120@gmail.com</a><br>
+                    Phone: <a href="tel:+919467544399">+91 94675 44399</a></p>
+                    <p>Address: Uklana Mandi, Hisar - 125113</p>
+                </section>
+            </div>
+            <div>
+                <section id="achievements">
+                    <h2>Academic Achievements</h2>
+                    <p>Recognized for outstanding performance in core programming subjects during semester evaluations.</p>
+                </section>
+                <section id="skills">
+                    <h2>Technical Competencies</h2>
+                    <ul class="skills-list">
+                        <li>C++</li>
+                        <li>Java</li>
+                        <li>Python</li>
+                    </ul>
+                </section>
+                <section id="interpersonal">
+                    <h2>Interpersonal Skills</h2>
+                    <ul class="skills-list">
+                        <li>Team Leadership</li>
+                        <li>Management</li>
+                        <li>Coordination</li>
+                        <li>Decision Making</li>
+                    </ul>
+                </section>
+                <section id="hobbies">
+                    <h2>Interests & Hobbies</h2>
+                    <ul class="hobbies-list">
+                        <li>Cinephile</li>
+                        <li>Swimming</li>
+                        <li>Travelling</li>
+                        <li>Football</li>
+                    </ul>
+                </section>
+                <section id="languages">
+                    <h2>Languages Known</h2>
+                    <p>English, Hindi, Punjabi</p>
+                </section>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
